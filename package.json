@@ -1,0 +1,15 @@
+{
+  "name": "discord-welcome-bot-2077",
+  "version": "1.0.1",
+  "description": "cv2-welcome-bot-2077",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1"
+  },
+  "engines": {
+    "node": ">=16.11.0"
+  }
+}
